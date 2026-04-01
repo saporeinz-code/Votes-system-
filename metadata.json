@@ -1,0 +1,5 @@
+{
+  "name": "Student Voting System",
+  "description": "A complete voter-end flow for student elections, featuring login, dashboard, candidate viewing, and secure voting.",
+  "requestFramePermissions": []
+}
